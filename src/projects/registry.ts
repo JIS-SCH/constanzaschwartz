@@ -5,6 +5,7 @@ import * as designWeek from './design-week-mexico'
 import * as eco from './eco-al-infinito'
 import * as masAlla from './mas-alla-del-infinito'
 import * as mutek from './mutek'
+import * as inocencia from './inocencia-indomita'
 
 // The project index modules are 'use client'. When server code (e.g.
 // generateStaticParams) imports them, non-component re-exports like `meta` come
@@ -16,6 +17,7 @@ import { meta as designWeekMeta } from './design-week-mexico/meta'
 import { meta as ecoMeta } from './eco-al-infinito/meta'
 import { meta as masAllaMeta } from './mas-alla-del-infinito/meta'
 import { meta as mutekMeta } from './mutek/meta'
+import { meta as inocenciaMeta } from './inocencia-indomita/meta'
 
 interface Entry {
   mod: ProjectModule
@@ -23,6 +25,7 @@ interface Entry {
 }
 
 const ORDERED: Entry[] = [
+  { mod: inocencia, meta: inocenciaMeta },
   { mod: alterego, meta: alteregoMeta },
   { mod: mutek, meta: mutekMeta },
   { mod: eco, meta: ecoMeta },

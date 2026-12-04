@@ -10,6 +10,7 @@ import { useLanguage } from '@/src/i18n/LanguageProvider'
 
 const PROJECT_ROWS = [
   [
+    { name: 'INOCENCIA INDÓMITA', slug: 'inocencia-indomita' },
     { name: 'MÁS ALLÁ DEL INFINITO', slug: 'mas-alla-del-infinito' },
     { name: 'ECO AL INFINITO', slug: 'eco-al-infinito' },
   ],

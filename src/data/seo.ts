@@ -36,6 +36,12 @@ export const PAGE_SEO: Record<string, SEOData> = {
 };
 
 export const PROJECT_SEO: Record<string, SEOData> = {
+  'inocencia-indomita': {
+    title: 'Inocencia Indómita | Constanza Schwartz',
+    description: 'Inocencia Indómita es una intervención site-specific que desarticula la monotonía del paisaje industrial a través de superficies espejadas que desafían la percepción convencional.',
+    ogImage: '/og/og-project-inocencia-indomita.jpg',
+    schema: 'CreativeWork',
+  },
   'mas-alla-del-infinito': {
     title: 'Más Allá Del Infinito | Constanza Schwartz',
     description: 'Muestra individual multisensorial 2024 . Ungallery',
