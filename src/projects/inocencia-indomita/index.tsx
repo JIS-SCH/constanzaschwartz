@@ -101,8 +101,8 @@ export function Component() {
 
       <section className={`${styles.grid} ${styles.intro}`} aria-label="Ficha técnica y presentación">
         <div className={styles.facts}>
-          <p>“INOCENCIA INDÓMITA” por Constanza Schwartz</p>
-          {COPY.facts.map(fact => <p key={fact}>{fact}</p>)}
+          <p><strong>“INOCENCIA INDÓMITA”</strong> por Constanza Schwartz</p>
+          {COPY.facts.map(([label, value]) => <p key={label}><strong>{label}</strong> {value}</p>)}
         </div>
         <p className={`${styles.copy} ${styles.introCopy}`}>{COPY.intro}</p>
       </section>

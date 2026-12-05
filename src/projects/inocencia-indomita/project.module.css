@@ -28,6 +28,7 @@
   margin: 0;
 }
 .facts p { margin: 0; }
+.facts strong { font-weight: 600; }
 .facts, .natureCopy, .participationCopy, .memoryCopy { margin-left: calc(122 * var(--unit)); }
 .introCopy, .landscapeCopy, .ancestralCopy { margin-left: calc(854 * var(--unit)); }
 .innocenceCopy { margin-left: calc(814 * var(--unit)); }

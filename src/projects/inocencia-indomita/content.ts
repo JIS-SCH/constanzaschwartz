@@ -16,13 +16,13 @@ export const COPY = {
     "LA INOCENCIA NO ES UN DESCONOCIMIENTO, SINO LA CAPACIDAD DE VOLVER A MIRAR."
   ],
   "facts": [
-    "Año: 2026",
-    "Locación: Tomas Redrado Art Gallery, Miami, USA",
-    "Medidas: 55cm x 25cm x 240cm",
-    "Materialidad: Acero inoxidable pulido espejo. Base: acero inoxidable cepillado.",
-    "Texto Curatorial: Agustín Berro Madero",
-    "Registro Fotográfico: Juan Ignacio Scheller",
-    "Registro Audiovisual: Constanza Schwartz, Juan Ignacio Scheller",
-    "Edición: Martín Rois"
+    ["Año:", "2026"],
+    ["Locación:", "Tomas Redrado Art Gallery, Miami, USA"],
+    ["Medidas:", "55cm x 25cm x 240cm"],
+    ["Materialidad:", "Acero inoxidable pulido espejo. Base: acero inoxidable cepillado."],
+    ["Texto Curatorial:", "Agustín Berro Madero"],
+    ["Registro Fotográfico:", "Juan Ignacio Scheller"],
+    ["Registro Audiovisual:", "Constanza Schwartz, Juan Ignacio Scheller"],
+    ["Edición:", "Martín Rois"]
   ]
 } as const

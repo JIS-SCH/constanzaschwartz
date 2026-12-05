@@ -44,6 +44,9 @@ export function ProjectView({ slug }: { slug: string }) {
     >
       <Component />
       {gallery && <ParallaxGallery images={gallery} />}
+      {['inocencia-indomita', 'el-tateti-irrealizable'].includes(slug) && (
+        <div aria-hidden="true" data-project-ending-space style={{ height: 40 }} />
+      )}
     </div>
   )
 }

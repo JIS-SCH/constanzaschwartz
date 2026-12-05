@@ -46,5 +46,19 @@ test('both static routes preserve the supplied copy and all body photographs', (
     for (const image of ASSETS.images) assert(html.includes(image.src), image.src)
     for (const text of COPY.marquees) assert(html.includes(text), text)
     assert(html.includes('og-project-inocencia-indomita.jpg'))
+    assert(html.includes('<strong>“INOCENCIA INDÓMITA”</strong>'))
+    for (const [label, value] of COPY.facts) {
+      assert(html.includes(`<strong>${label}</strong>`), label)
+      assert(html.includes(value), value)
+    }
+  }
+})
+
+test('both new projects reserve an extra 40px outside animated content and bold fact labels', () => {
+  const view = read('app/(es)/project/[slug]/ProjectView.tsx')
+  assert.match(view, /\['inocencia-indomita', 'el-tateti-irrealizable'\]\.includes\(slug\) && \(\s*<div aria-hidden="true" data-project-ending-space style=\{\{ height: 40 \}\}/)
+  for (const slug of ['inocencia-indomita', 'el-tateti-irrealizable']) {
+    const css = read(`src/projects/${slug}/project.module.css`)
+    assert.match(css, /\.facts strong\s*\{\s*font-weight:\s*600;/)
   }
 })
