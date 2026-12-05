@@ -61,3 +61,45 @@ from visual captures; a subpixel-perfect export comparison is not claimed.
 Real-device Safari/Android validation and client acceptance remain outstanding.
 
 final result: passed
+
+# El Tateti Irrealizable: Composition QA
+
+Scope: new ES/EN project, registry/menu entries and route metadata only. No shared
+animation speeds, players, tunnel, carousel implementation or existing project
+compositions were changed.
+
+## Sources And Composition
+
+- Client Figma desktop 1440px and mobile 390px frames, plus the supplied Spanish
+  and English documents. Editorial text is preserved in each language.
+- Original desktop/mobile covers, 17 photographs, seven carousel photographs and
+  two three-frame GIFs are stored locally. Reduced-motion posters use first frames.
+- Compared stepped-image sizes, offsets and stacking against source screenshots.
+  The middle photograph covers both neighbors; paired images have explicit layers.
+- Collage parallax uses its own section as the trigger. Using the article as the
+  trigger initially moved groups too far; the scoped trigger preserves spacing.
+- Existing fonts, motion tokens and black/white palette are reused. No background
+  blur, artificial image extension or new player behavior was introduced.
+
+## Evidence And Verification
+
+- Source captures: `/private/tmp/tateti-reference/01.png` through `14.png`.
+- Figma-left/local-right comparisons: `comparison-desktop.png` and
+  `comparison-mobile.png` in the same temporary directory.
+- Chrome responsive checks at 320, 390, 768, 1024, 1200, 1201, 1440 and 1920px:
+  no horizontal overflow or paragraph/photo intersections in the Spanish layout.
+  Results: `/private/tmp/tateti-reference/responsive-after.json`.
+- English selector and approved English copy verified in the browser. Both GIFs
+  load their original files. New Home card opens the English project route.
+- Production build, scoped ESLint and 11 content/language/media tests pass.
+- Browser console includes an existing logo sizing warning and a hydration warning
+  for an extension-injected `cz-shortcut-listen` body attribute, unrelated to this
+  project. Neither was concealed or patched as part of this change.
+
+## Limits
+
+Anonymous Figma view does not expose numeric layer inspection; visual captures
+were used, so subpixel-perfect equality is not claimed. Responsive Chrome checks
+do not replace physical Safari/Android testing. OS reduced-motion behavior has
+static markup coverage, not a physical-device test. Client review and publication
+remain pending; no commit or deployment was performed.

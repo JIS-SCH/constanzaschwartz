@@ -127,7 +127,7 @@ test('all explicit copy keys and supplied Alterego credit roles exist', () => {
 
 test('static export includes both languages with matching canonical and hreflang', () => {
   const paths = ['', '/profile', '/contact', ...[
-    'inocencia-indomita', 'mutek', 'eco-al-infinito', 'mas-alla-del-infinito',
+    'el-tateti-irrealizable', 'inocencia-indomita', 'mutek', 'eco-al-infinito', 'mas-alla-del-infinito',
     'design-week-mexico', 'silvestre-y-la-naranja-alterego',
   ].map(slug => `/project/${slug}`)]
   for (const path of paths) {

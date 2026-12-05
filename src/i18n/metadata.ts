@@ -8,7 +8,8 @@ export function localizedMetadata(key: string, path: string): Metadata {
   const title = key === 'home' || key === 'profile' ? 'Constanza Schwartz' :
     key === 'contact' ? 'Contact | Constanza Schwartz' :
     key === 'mas-alla-del-infinito' ? 'Beyond Infinity | Constanza Schwartz' :
-    key === 'eco-al-infinito' ? 'Echo to Infinity | Constanza Schwartz' : data.title
+    key === 'eco-al-infinito' ? 'Echo to Infinity | Constanza Schwartz' :
+    key === 'el-tateti-irrealizable' ? 'The Unattainable Tic-Tac-Toe | Constanza Schwartz' : data.title
   return {
     metadataBase: new URL(BASE_URL),
     title,

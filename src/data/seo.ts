@@ -36,6 +36,12 @@ export const PAGE_SEO: Record<string, SEOData> = {
 };
 
 export const PROJECT_SEO: Record<string, SEOData> = {
+  'el-tateti-irrealizable': {
+    title: 'El Tatetí Irrealizable | Constanza Schwartz',
+    description: 'Jugar fue lo primero que hizo el hombre en la tierra, no fue construir. Pasamos la vida tratando de realizar tatetís irrealizables, no de jugar.',
+    ogImage: '/og/og-project-el-tateti-irrealizable.jpg',
+    schema: 'CreativeWork',
+  },
   'inocencia-indomita': {
     title: 'Inocencia Indómita | Constanza Schwartz',
     description: 'Inocencia Indómita es una intervención site-specific que desarticula la monotonía del paisaje industrial a través de superficies espejadas que desafían la percepción convencional.',

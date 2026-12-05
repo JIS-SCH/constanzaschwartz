@@ -40,7 +40,7 @@ export function ProjectView({ slug }: { slug: string }) {
   return (
     <div
       className={'project-page-padding'}
-      style={{ minHeight: '100vh', color: '#fff', paddingTop: isWideCreditsProject ? 0 : slug === 'inocencia-indomita' ? '110px' : '80px', paddingBottom: isWideCreditsProject ? 0 : undefined }}
+      style={{ minHeight: '100vh', color: '#fff', paddingTop: isWideCreditsProject ? 0 : ['inocencia-indomita', 'el-tateti-irrealizable'].includes(slug) ? '110px' : '80px', paddingBottom: isWideCreditsProject ? 0 : undefined }}
     >
       <Component />
       {gallery && <ParallaxGallery images={gallery} />}
